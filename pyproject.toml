@@ -1,0 +1,13 @@
+[project]
+name = "eag-mcp-demo"
+version = "0.1.0"
+description = "EAG v3 course assignment: MCP server with web search, notes CRUD, and Prefab dashboard."
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp[apps]>=2.0",
+    "prefab-ui==0.19.1",
+    "httpx>=0.27",
+]
+
+[tool.uv]
+package = false
